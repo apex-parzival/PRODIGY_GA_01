@@ -1,0 +1,6 @@
+gpt2-custom/
+gpt2-custom-final/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
